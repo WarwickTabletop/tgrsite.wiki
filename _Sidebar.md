@@ -1,6 +1,6 @@
 # User guides
-[[Gravatar]] - setting up profile pictures using Gravatar
+- [[Gravatar]] - setting up profile pictures using Gravatar
 
 # Admin guides
--[[Gallery]] - adding images to the "Gallery" page
--[[The-Pages-system]] - editing the homepage and other Pages
+- [[Gallery]] - adding images to the "Gallery" page
+- [[The-Pages-system]] - editing the homepage and other Pages
