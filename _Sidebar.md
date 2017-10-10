@@ -3,4 +3,4 @@
 
 # Admin guides
 - [[Gallery]] - adding images to the "Gallery" page
-- [[The Pages System|The-Pages-system]] - editing the homepage and other Pages
+- [[The Pages system|The-Pages-system]] - editing the homepage and other Pages
