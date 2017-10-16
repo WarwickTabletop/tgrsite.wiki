@@ -5,7 +5,7 @@ The latest update will add a Pages system, allowing pages such as the homepage t
 
 The sidebar fields are used to add content to the sidebars of that page. To use a nice panel, use this template.
 
-```
+```html
 <div class="panel panel-default">
 	<div class="panel-heading">
 		Panel heading content (Optional)
