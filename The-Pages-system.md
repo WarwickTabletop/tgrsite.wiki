@@ -1,7 +1,7 @@
 The latest update will add a Pages system, allowing pages such as the homepage to be edited without needing a code update. Here's how it works:
 
 - Pages can be added and edited in the admin site, under Pages. They may contain either Markdown or HTML for structure (though the two don't always play nice together).
-- Currently, the only use for the system is the homepage. The page with the name "index" will be used on the homepage. As this feature is developed, it will see use on other parts of the website.
+- It is now used for all pages that arn't based on any database information.
 
 The leftbar/rightbar fields are used to add content to the sidebars of that page. To use a nice panel, use this template.
 
