@@ -16,4 +16,16 @@ The leftbar/rightbar fields are used to add content to the sidebars of that page
 </div>
 ```
 
-If you want the panel to be collapsible, change `class="panel panel-default"` to `class="panel panel-default accordion"`.
+If you want the panel to be collapsible, use this instead:
+```html
+<div class="panel panel-default">
+	<div class="panel-heading">
+		Panel heading content (Optional)
+	</div>
+	<div class = "panel-collapse collapse in">
+		<div class="panel-body">
+			Panel main body content
+		</div>
+	</div>
+</div>
+```
